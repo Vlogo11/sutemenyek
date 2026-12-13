@@ -1,0 +1,7 @@
+C:\Users\Mark\source\repos\Cukraszda\Cukraszda\bin\Debug\Cukraszda.exe.config
+C:\Users\Mark\source\repos\Cukraszda\Cukraszda\bin\Debug\Cukraszda.exe
+C:\Users\Mark\source\repos\Cukraszda\Cukraszda\bin\Debug\Cukraszda.pdb
+C:\Users\Mark\source\repos\Cukraszda\Cukraszda\obj\Debug\Cukraszda.csproj.AssemblyReference.cache
+C:\Users\Mark\source\repos\Cukraszda\Cukraszda\obj\Debug\Cukraszda.csproj.CoreCompileInputs.cache
+C:\Users\Mark\source\repos\Cukraszda\Cukraszda\obj\Debug\Cukraszda.exe
+C:\Users\Mark\source\repos\Cukraszda\Cukraszda\obj\Debug\Cukraszda.pdb
